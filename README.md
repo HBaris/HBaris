@@ -14,7 +14,7 @@
 
 ### 👋 About me
 
-- 🛠️ **Full-stack software engineer** with about 2.5 years of professional experience, plus three internships.
+- 🛠️ **Full-stack software engineer** with 3 years of software experience, internships included.
 - 📱 **Sole developer of Kent360**, a React Native marketplace that shipped to the App Store: app, Three.js 3D engine, backend and website.
 - 🎮 **I build games:** a physics ragdoll sword game players loved on mobile, an Unreal Engine 5 survival game, a Roblox tycoon.
 - 🤖 **I work with AI coding agents every day** (Claude Code, Google Antigravity), with task decomposition, independent review, and verification on real devices and data before anything ships.
